@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Home | AI Engineer">
+	<section class="nes-container is-dark with-title">
+		<p class="title">Player 1 Ready</p>
+		<div style="display: flex; align-items: center; gap: 40px; flex-wrap: wrap;">
+			<div style="flex: 1; text-align: center;">
+				<i class="nes-octocat animate"></i>
+			</div>
+			<div style="flex: 2;">
+				<h1>Hello, World!</h1>
+				<p>I am a Data Scientist and AI Engineer.</p>
+				<p>I build intelligent systems and explore the frontiers of machine learning.</p>
+				
+				<div style="margin-top: 20px;">
+					<p>Select your destination:</p>
+					<a href="/about" class="nes-btn is-primary">View Profile</a>
+					<a href="https://github.com" target="_blank" class="nes-btn">
+						<i class="nes-icon github is-small"></i> GitHub
+					</a>
+					<a href="https://linkedin.com" target="_blank" class="nes-btn is-primary">
+						<i class="nes-icon linkedin is-small"></i> LinkedIn
+					</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section style="margin-top: 50px;">
+		<div class="nes-container with-title is-centered">
+			<p class="title">Recent Quests</p>
+			<p>Check out my latest projects and experiments.</p>
+			<!-- Project cards would go here -->
+			<p><em>No active quests found in log.</em></p>
+		</div>
+	</section>
+</BaseLayout>

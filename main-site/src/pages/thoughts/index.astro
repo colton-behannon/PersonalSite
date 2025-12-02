@@ -1,0 +1,28 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const posts = (await getCollection('thoughts')).sort(
+	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+---
+
+<BaseLayout title="Thoughts | Blog">
+	<section class="nes-container with-title">
+		<p class="title">Thoughts Log</p>
+		
+		<div class="nes-list is-disc">
+			{posts.map((post) => (
+				<div style="margin-bottom: 20px;">
+					<h3>
+						<a href={`/thoughts/${post.slug}/`}>{post.data.title}</a>
+					</h3>
+					<p style="color: #aaa; font-size: 0.8rem;">
+						{post.data.pubDate.toLocaleDateString()}
+					</p>
+					<p>{post.data.description}</p>
+				</div>
+			))}
+		</div>
+	</section>
+</BaseLayout>

@@ -1,0 +1,101 @@
+---
+import 'nes.css/css/nes.min.css';
+import '@fontsource/press-start-2p';
+
+interface Props {
+	title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="description" content="Data Scientist & AI Engineer Portfolio" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{title}</title>
+		<style is:global>
+			/* Global Font Settings */
+			body {
+				font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+				background-color: #212529; /* Dark background */
+				color: #fff;
+				padding-bottom: 50px;
+			}
+
+			h1, h2, h3, h4, h5, h6 {
+				font-family: 'Press Start 2P', system-ui;
+				text-transform: uppercase;
+				line-height: 1.5;
+			}
+
+			a {
+				text-decoration: none;
+			}
+
+			/* Container override for NES.css to center content */
+			.container {
+				max-width: 980px;
+				margin: 0 auto;
+				padding: 0 20px;
+			}
+
+			.nav-brand {
+				font-family: 'Press Start 2P', system-ui;
+				font-size: 1.2rem;
+				color: #fff;
+			}
+			
+			.nav-brand:hover {
+				text-decoration: none;
+				color: #d3d3d3;
+			}
+
+			header {
+				padding: 20px 0;
+				margin-bottom: 40px;
+				border-bottom: 4px solid #fff;
+			}
+
+			nav {
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+			}
+
+			.nav-links {
+				display: flex;
+				gap: 20px;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="container">
+			<header>
+				<nav>
+					<a href="/" class="nav-brand">
+						<i class="nes-icon coin is-small"></i> Portfolio
+					</a>
+					<div class="nav-links">
+						<a href="/" class="nes-btn is-primary">Home</a>
+						<a href="/about" class="nes-btn">About</a>
+						<a href="/thoughts" class="nes-btn is-warning">Thoughts</a>
+						<a href="/resume" class="nes-btn is-success">Resume</a>
+					</div>
+				</nav>
+			</header>
+			<main>
+				<slot />
+			</main>
+			<footer style="margin-top: 50px; text-align: center;">
+				<p>
+					<i class="nes-icon heart is-small"></i> Built with Astro & NES.css
+				</p>
+			</footer>
+		</div>
+	</body>
+</html>
