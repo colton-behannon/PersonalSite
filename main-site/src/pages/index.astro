@@ -2,9 +2,9 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
-<BaseLayout title="Home | AI Engineer">
+<BaseLayout title="Home | Colton Behannon">
 	<section class="nes-container is-dark with-title">
-		<p class="title">Player 1 Ready</p>
+		<p class="title" style="margin-top: -2.5rem;">Player 1 Ready</p>
 		<div style="display: flex; align-items: center; gap: 40px; flex-wrap: wrap;">
 			<div style="flex: 1; text-align: center;">
 				<i class="nes-octocat animate"></i>
@@ -12,7 +12,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 			<div style="flex: 2;">
 				<h1>Hello, World!</h1>
 				<p>I am a Data Scientist and AI Engineer.</p>
-				<p>I build intelligent systems and explore the frontiers of machine learning.</p>
+				<p>I build intelligent systems and explore the frontiers of artificial intelligence.</p>
 				
 				<div style="margin-top: 20px;">
 					<p>Select your destination:</p>
@@ -20,7 +20,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 					<a href="https://github.com" target="_blank" class="nes-btn">
 						<i class="nes-icon github is-small"></i> GitHub
 					</a>
-					<a href="https://linkedin.com" target="_blank" class="nes-btn is-primary">
+					<a href="https://www.linkedin.com/in/coltonbehannon/" target="_blank" class="nes-btn is-primary">
 						<i class="nes-icon linkedin is-small"></i> LinkedIn
 					</a>
 				</div>
@@ -29,11 +29,51 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 	</section>
 
 	<section style="margin-top: 50px;">
-		<div class="nes-container with-title is-centered">
-			<p class="title">Recent Quests</p>
-			<p>Check out my latest projects and experiments.</p>
-			<!-- Project cards would go here -->
-			<p><em>No active quests found in log.</em></p>
+		<div class="nes-container is-dark with-title is-centered">
+			<p class="title" style="margin-top: -2.5rem;">Recent Quests</p>
+			
+			<div style="display: flex; flex-wrap: wrap; gap: 30px; justify-content: center; margin-top: 20px;">
+				
+				<!-- Quest 1 -->
+				<div class="nes-container is-rounded is-dark" style="width: 350px; text-align: left;">
+					<p class="title">Portfolio Site</p>
+					<p>A retro-themed informational site built with Astro, Docker, and NES.css. Deployed on a home server.</p>
+					<div style="margin: 15px 0;">
+						<span class="nes-badge">
+							<span class="is-primary">Astro</span>
+						</span>
+						<span class="nes-badge">
+							<span class="is-success">Docker</span>
+						</span>
+					</div>
+					<a href="https://github.com/colton-behannon/PortfolioSite" target="_blank" class="nes-btn is-primary">View Code</a>
+				</div>
+
+				<!-- Quest 2 -->
+				<div class="nes-container is-rounded is-dark" style="width: 350px; text-align: left;">
+					<p class="title">AI Agent Discord Bot</p>
+					<p>Agentic Discord bot for retrieving League of Legends stats and roasting friends on their gameplay.</p>
+					<div style="margin: 15px 0;">
+						<span class="nes-badge">
+							<span class="is-warning">Python</span>
+						</span>
+						<span class="nes-badge">
+							<span class="is-error">smolagents</span>
+						</span>
+					</div>
+					<a href="#" class="nes-btn is-disabled">View Code</a>
+				</div>
+
+				<!-- Quest 3 -->
+				<div class="nes-container is-rounded is-dark" style="width: 350px; text-align: left;">
+					<p class="title">Founded Behannon Tech Solutions</p>
+					<p>A Houston based consultancy providing AI advisory and training services.</p>
+					<div style="margin: 15px 0;">
+					</div>
+					<a href="https://www.behannonai.com/" target="_blank" class="nes-btn is-primary">Visit Site</a>
+				</div>
+			</div>
+
 		</div>
 	</section>
 </BaseLayout>
