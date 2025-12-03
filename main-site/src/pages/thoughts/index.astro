@@ -7,9 +7,9 @@ const posts = (await getCollection('thoughts')).sort(
 );
 ---
 
-<BaseLayout title="Thoughts | Blog">
-	<section class="nes-container with-title">
-		<p class="title">Thoughts Log</p>
+<BaseLayout title="Thoughts">
+	<section class="nes-container is-dark with-title">
+		<p class="title" style="margin-top: -2.5rem;">Thoughts</p>
 		
 		<div class="nes-list is-disc">
 			{posts.map((post) => (
