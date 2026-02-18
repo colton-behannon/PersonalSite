@@ -1,6 +1,7 @@
 ---
 layout: ../layouts/BaseLayout.astro
-title: About Me
+title: About | Colton Behannon
+description: About Colton Behannon, including background, skills, and interests in data science and AI engineering.
 ---
 
 <div class="nes-container is-dark with-title">
