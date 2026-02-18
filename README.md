@@ -36,6 +36,17 @@ A retro-themed portfolio website for a Data Scientist / AI Engineer, built with 
     ```
     Visit `http://localhost:4321` to see the site.
 
+## 🚀 Deployment (Cloudflare Pages)
+
+1.  Create a new Cloudflare Pages project and connect this repository.
+2.  Configure build settings:
+    *   **Root directory:** `main-site`
+    *   **Build command:** `npm run build`
+    *   **Build output directory:** `dist`
+3.  Deploy.
+
+> The Astro app is configured for static output and is compatible with Cloudflare Pages.
+
 ## 🚀 Deployment (Self-Hosted)
 
 This project is designed to run on a home server (Ubuntu) using Docker Compose.
