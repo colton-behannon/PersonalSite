@@ -1,6 +1,6 @@
 # Main Site (Astro)
 
-This directory contains the Astro app for the portfolio site.
+This directory contains the Astro app for my personal site.
 
 ## Local development
 
@@ -25,6 +25,10 @@ This app is configured for static output and is compatible with Cloudflare Pages
 ### Node version
 
 Use Node.js 20+ for best compatibility with Astro 5.
+
+### Environment variable (recommended)
+
+Set `SITE_URL` in Cloudflare Pages (for example, `https://your-domain.com`) so canonical tags, `robots.txt`, and `sitemap.xml` use your production domain.
 
 ### Optional: deploy with Wrangler CLI
 

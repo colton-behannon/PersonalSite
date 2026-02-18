@@ -15,7 +15,11 @@ const post = Astro.props;
 const { Content } = await post.render();
 ---
 
-<BaseLayout title={post.data.title}>
+<BaseLayout
+	title={`${post.data.title} | Colton Behannon`}
+	description={post.data.description}
+	ogImage={post.data.heroImage}
+>
 	<article class="nes-container is-rounded">
 		<div style="margin-bottom: 2rem; border-bottom: 2px dashed #fff; padding-bottom: 1rem;">
 			<h1>{post.data.title}</h1>
