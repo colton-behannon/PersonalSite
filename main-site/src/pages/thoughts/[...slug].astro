@@ -27,7 +27,13 @@ const { Content } = await post.render();
 		</div>
 		{post.data.heroImage && (
 			<div style="margin-bottom: 2rem;">
-				<img src={post.data.heroImage} alt={post.data.title} style="width: 100%; image-rendering: pixelated;" />
+				<img
+					src={post.data.heroImage}
+					alt={post.data.title}
+					loading="lazy"
+					decoding="async"
+					style="width: 100%; image-rendering: pixelated;"
+				/>
 			</div>
 		)}
 		<div class="content">

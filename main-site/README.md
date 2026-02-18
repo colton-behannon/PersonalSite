@@ -30,6 +30,10 @@ Use Node.js 20+ for best compatibility with Astro 5.
 
 Set `SITE_URL` in Cloudflare Pages (for example, `https://your-domain.com`) so canonical tags, `robots.txt`, and `sitemap.xml` use your production domain.
 
+### Security and cache headers
+
+Cloudflare Pages reads the `public/_headers` file in this project. It is configured with baseline security headers (CSP, HSTS, `X-Content-Type-Options`, etc.) and cache policies for static assets.
+
 ### Optional: deploy with Wrangler CLI
 
 `wrangler.toml` is included with `pages_build_output_dir = "./dist"`.
