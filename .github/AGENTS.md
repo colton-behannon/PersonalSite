@@ -7,7 +7,7 @@ Personal portfolio site for a Data Scientist / AI Engineer. Built with **Astro 5
 ## Repository Structure
 
 ```
-PortfolioSite/
+PersonalSite/
 ├── main-site/          # All Astro source code — work here
 │   ├── src/
 │   │   ├── content/thoughts/   # Blog posts as Markdown files
