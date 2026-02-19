@@ -1,6 +1,6 @@
-# Portfolio Site
+# Personal Site
 
-A retro-themed portfolio website for a Data Scientist / AI Engineer, built with **Astro** and **NES.css**.
+A retro-themed personal website, built with **Astro** and **NES.css**.
 
 ## 🎮 Features
 
@@ -46,19 +46,6 @@ A retro-themed portfolio website for a Data Scientist / AI Engineer, built with 
 3.  Deploy.
 
 > The Astro app is configured for static output and is compatible with Cloudflare Pages.
-
-## 🚀 Deployment (Self-Hosted)
-
-This project is designed to run on a home server (Ubuntu) using Docker Compose.
-
-1.  **Build and Run:**
-    From the project root (where `docker-compose.yml` is):
-    ```bash
-    docker-compose up --build -d
-    ```
-
-2.  **Access:**
-    The site will be available at `http://localhost:8080` (or your server's IP).
 
 ## 📂 Project Structure
 
