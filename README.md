@@ -21,8 +21,8 @@ A retro-themed personal website, built with **Astro** and **NES.css**.
 ### Local Setup
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/colton-behannon/PortfolioSite.git
-    cd PortfolioSite/main-site
+    git clone https://github.com/colton-behannon/PersonalSite.git
+    cd PersonalSite/main-site
     ```
 
 2.  Install dependencies:
