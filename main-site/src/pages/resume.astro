@@ -16,12 +16,16 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 		</div>
 
 		<div style="height: 800px; border: 4px solid black;">
-			<object data="/resume.pdf" type="application/pdf" width="100%" height="100%">
-				<div style="padding: 20px; text-align: center;">
-					<p>Unable to display PDF file directly.</p>
-					<a href="/resume.pdf" class="nes-btn">Download instead</a>
-				</div>
-			</object>
+			<iframe
+				src="/resume.pdf"
+				title="Resume PDF"
+				width="100%"
+				height="100%"
+				style="border: 0;"
+			>
+				<p>Unable to display PDF file directly.</p>
+				<a href="/resume.pdf" class="nes-btn">Download instead</a>
+			</iframe>
 		</div>
 	</section>
 </BaseLayout>
