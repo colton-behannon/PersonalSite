@@ -4,8 +4,6 @@ description: 'First post on my new retro portfolio.'
 pubDate: '2025-12-01'
 ---
 
-# Hello World
-
 This is the first post on my new portfolio site. I built this using **Astro** and **NES.css**.
 
 ## Why Retro?

@@ -4,8 +4,6 @@ description: 'My experience at the AI in Energy Summit 2026.'
 pubDate: '2026-02-27'
 ---
 
-# AI in Energy Summit, Houston 2026
-
 ## Day 1
 I came to the AI in Energy Summit with industry-focused expectations: less about cutting-edge research, more about real actions peers across the energy sector are taking and how they are navigating AI challenges. Day 1 left me with some reservations. 
 
