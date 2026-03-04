@@ -1,3 +1,9 @@
+---
+title: 'AI in Energy Summit, Houston 2026'
+description: 'My experience at the AI in Energy Summit 2026.'
+pubDate: '2026-02-27'
+---
+
 # AI in Energy Summit, Houston 2026
 
 ## Day 1
