@@ -4,7 +4,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
 <BaseLayout
 	title="Home | Colton Behannon"
-	description="Portfolio of Colton Behannon, a Data Scientist and AI Engineer building practical AI systems."
+	description="Colton Behannon’s personal site about building AI agents, figuring out why they fail, and tinkering with side projects."
 >
 	<section class="nes-container is-dark with-title">
 		<p class="title" style="margin-top: -2.5rem;">Player 1 Ready</p>
@@ -14,13 +14,13 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 			</div>
 			<div class="hero-copy">
 				<h1>Hello, World!</h1>
-				<p>I am a Data Scientist and AI Engineer.</p>
-				<p>I build intelligent systems and explore the frontiers of artificial intelligence.</p>
+				<p>I like building AI agents, figuring out why they fail, and tinkering with side projects for fun.</p>
+				<p>Lately I’ve been working on a coding harness and wondering when a second pass actually helps.</p>
 				
 				<div class="hero-links">
 					<p>Select your destination:</p>
 					<a href="/about" class="nes-btn is-primary">View Profile</a>
-					<a href="https://github.com" target="_blank" rel="noopener noreferrer" class="nes-btn">
+					<a href="https://github.com/colton-behannon" target="_blank" rel="noopener noreferrer" class="nes-btn">
 						<i class="nes-icon github is-small"></i> GitHub
 					</a>
 					<a href="https://www.linkedin.com/in/coltonbehannon/" target="_blank" rel="noopener noreferrer" class="nes-btn is-primary">
@@ -36,11 +36,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 			<p class="title" style="margin-top: -2.5rem;">Recent Quests</p>
 			
 			<div class="quests-grid">
-				
-				<!-- Quest 1 -->
 				<div class="nes-container is-rounded is-dark quest-card">
-					<p class="title">Portfolio Site</p>
-					<p>A retro-themed informational site built with Astro, Docker, and NES.css. Deployed on a home server.</p>
+					<p class="title">PersonalSite</p>
+					<p>This is where I write about what I’m curious about and share what I build for fun. I built it with Astro and NES.css.</p>
 					<div class="quest-tags">
 						<span class="nes-badge">
 							<span class="is-primary">Astro</span>
@@ -51,33 +49,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 					</div>
 					<a href="https://github.com/colton-behannon/PersonalSite" target="_blank" rel="noopener noreferrer" class="nes-btn is-primary">View Code</a>
 				</div>
-
-				<!-- Quest 2 -->
-				<div class="nes-container is-rounded is-dark quest-card">
-					<p class="title">AI Agent Discord Bot</p>
-					<p>Agentic Discord bot for retrieving League of Legends stats and roasting friends on their gameplay.</p>
-					<div class="quest-tags">
-						<span class="nes-badge">
-							<span class="is-warning">Python</span>
-						</span>
-						<span class="nes-badge">
-							<span class="is-error">smolagents</span>
-						</span>
-					</div>
-					<a href="#" class="nes-btn is-disabled">View Code</a>
-				</div>
-
-				<!-- Quest 3 -->
-				<div class="nes-container is-rounded is-dark quest-card">
-					<p class="title">Founded Behannon Tech Solutions</p>
-					<p>A Houston based consultancy providing AI advisory and training services.</p>
-					<div class="quest-tags">
-					</div>
-					<a href="https://www.behannonai.com/" target="_blank" rel="noopener noreferrer" class="nes-btn is-primary">Visit Site</a>
-				</div>
 			</div>
 
 		</div>
+	</section>
+
+	<section class="quests-section nes-container is-dark with-title" aria-labelledby="past-projects-title">
+		<p id="past-projects-title" class="title" style="margin-top: -2.5rem;">Past Projects</p>
+		<p><strong>Discord bot.</strong> I ran this retired side project on an old laptop I repurposed as an Ubuntu server. It pulled League of Legends stats and roasted my friends about their gameplay.</p>
 	</section>
 
 	<style>
