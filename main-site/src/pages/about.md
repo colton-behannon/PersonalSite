@@ -1,40 +1,35 @@
 ---
 layout: ../layouts/BaseLayout.astro
 title: About | Colton Behannon
-description: About Colton Behannon, including background, skills, and interests in data science and AI engineering.
+description: A bit about Colton Behannon, how he got into data science, and what he does for fun.
 ---
 
-<div class="nes-container is-dark with-title">
-  <p class="title" style="margin-top: -2.5rem;">Character Stats</p>
-  
-  ## Class: Data Scientist / AI Engineer
-  **Level:** 100  
-  **Specialization:** Generative AI
+<section class="nes-container is-dark">
 
-  ### Skills
-  *   <i class="nes-icon is-small star"></i> **Coding**: Python, SQL
-  *   <i class="nes-icon is-small star"></i> **GenAI**: LLMs, Agents, RAG
-  *   <i class="nes-icon is-small star"></i> **ML**: PyTorch, Scikit-learn, XGBoost
+  # About me
 
-</div>
+  I got interested in data science in high school. I liked figuring out how things worked, and teenage me was probably a little too impressed when I read that data scientist was the “[sexiest job of the 21st century](https://hbr.org/2012/10/data-scientist-the-sexiest-job-of-the-21st-century).”
 
-<div class="nes-container is-dark with-title" style="margin-top: 30px;">
-  <p class="title" style="margin-top: -2.5rem;">Backstory</p>
+</section>
 
-  My journey began in high school when I first discovered data science. At the time, I was drawn to engineering because I loved understanding how things worked. But as I learned more about data science, I became captivated by the idea of uncovering hidden patterns and insights from data.
+<section class="nes-container is-dark with-title" style="margin-top: 30px;" aria-labelledby="backstory-title">
+  <p id="backstory-title" class="title" style="margin-top: -2.5rem;">Backstory</p>
 
-  This fascination, combined with data science being dubbed "The Sexiest Job of the 21st Century" (a title that admittedly swayed my ambitious teenage brain more than it probably should have), set me on my path.
+  I studied information systems, then got a master’s in statistics and data science at the University of Houston. My first job was as a statistician. I liked digging into a result and figuring out what was driving it. These days, that often means trying to work out where an AI agent went off track.
 
-  I earned my Bachelor's in Management Information Systems, followed by a Master's in Statistics and Data Science from the University of Houston. Shortly before graduation, I landed my first role as a statistician, and within a year achieved my goal of becoming a data scientist.
+  [View my résumé](/resume)
 
-  Nearly a decade later, I still share that same passion for uncovering the world's hidden secrets through data. In the past two years, I've combined this with my love of building, transitioning into AI engineering and becoming an expert in Generative AI and AI agents.
+</section>
 
-</div>
+<section class="nes-container is-dark with-title" style="margin-top: 30px;" aria-labelledby="inventory-title">
+  <p id="inventory-title" class="title" style="margin-top: -2.5rem;">Inventory</p>
 
-<div class="nes-container is-dark with-title" style="margin-top: 30px;">
-  <p class="title" style="margin-top: -2.5rem;">Inventory (Interests)</p>
-  
-  *   **Reading:** The Cosmere, The Kingkiller Chronicle, ASOIAF
-  *   **Gaming:** League of Legends, Overwatch, Stardew Valley
-  *   **Other:** Golf, Home Lab, Hiking
-</div>
+  I read a lot of fantasy, especially the Cosmere, *The Kingkiller Chronicle*, and *A Song of Ice and Fire*. I keep track of [what I’m reading on Goodreads](https://www.goodreads.com/user/show/64065630-colton-behannon).
+
+  I play League of Legends, Overwatch, and Stardew Valley. I also like golf, hiking, tinkering with my home lab, and hanging out with my dog, Theo.
+
+  <figure style="max-width: 360px; margin: 1.5rem 0 0;">
+    <img src="/theo.webp" width="768" height="1024" loading="lazy" alt="Theo sticking his head out of a car window" style="display: block; max-width: 100%; height: auto;" />
+    <figcaption style="margin-top: 0.5rem;">Theo on a car ride.</figcaption>
+  </figure>
+</section>
